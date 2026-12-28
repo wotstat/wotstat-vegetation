@@ -1,12 +1,15 @@
 ### | [RU](./README.md) | EN |
 
 > [!IMPORTANT]
-> At present, the mod is **definitely allowed on Lesta**. It is being monitored, but you will not be banned for using it.
-> ---
-> On WG, the mod's status is unclear and there is no definitive answer. To avoid any risk, it is best to use it only in `Replays`. There is no one to ban for watching a replay.
-> ---
+> The mod is currently **allowed on both Lesta and Wargaming**.
+>
+> **Lesta:** the developers have confirmed that the mod does not violate the game rules, but continue to monitor its use.
+>
+> **Wargaming:** the developers have also confirmed that the mod does not violate the game rules, but will closely monitor its use.
+>
+> If the developers' position changes, I will update this page. Current rules: [Lesta](https://tanki.su/ru/content/guide/ban/nonusefulmods/) · [Wargaming](https://worldoftanks.eu/en/content/guide/fair-play/prohibited-mods/).
 
-If anything changes, I will update this page, and the corresponding restriction will appear on the [game's list of prohibited mods](https://tanki.su/ru/content/guide/ban/nonusefulmods/). The mod does not change vegetation transparency; it adds newly generated objects that did not previously exist. Therefore, it does not fall under those rules.
+The mod does not change vegetation transparency; it adds newly generated objects that did not previously exist.
 
 # WotStat Vegetation
 
